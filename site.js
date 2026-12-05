@@ -72,7 +72,7 @@
     line('shared.footer.app', 'App', 'Footer heading above the preview and how-it-works links.');
     line('shared.footer.help', 'Help', 'Footer heading above support and the email address.');
     line('shared.footer.legal', 'Legal', 'Footer heading above privacy and delete account. Do not change the legal pages.');
-    line('shared.tagline', 'Know the wait before you walk in.', 'Homepage heading and the short line under the footer logo.');
+    line('shared.tagline', 'Know the wait before you go.', 'Homepage heading and the short line under the footer logo.');
     line('shared.footer.copyright', '© 2026 PickupRadar. Independent and not affiliated with Uber Eats, DoorDash or Grubhub.', 'Footer copyright line. Keep PickupRadar, Uber Eats, DoorDash, Grubhub and 2026.');
     line('shared.scale.aria', 'Wait ranges', 'Accessible name for the four wait-range examples. Not shown on screen.');
     line('shared.scale.quick', 'Quick', 'Caption under the shortest wait range.');
@@ -83,7 +83,7 @@
 
     line('home.meta.title', 'PickupRadar (Pickup Radar): pickup wait times for delivery drivers', 'Browser title and social title for the homepage. Keep both PickupRadar and Pickup Radar.');
     line('home.meta.description', 'See how long drivers wait at restaurants and stores before you go in. For Uber Eats, DoorDash and Grubhub drivers. No sign-up needed.', 'Homepage description for search and social cards. Keep Uber Eats, DoorDash and Grubhub.');
-    line('home.meta.imageAlt', 'PickupRadar. Know the wait before you walk in.', 'Description of the homepage share image. Keep PickupRadar.');
+    line('home.meta.imageAlt', 'PickupRadar. Know the wait before you go.', 'Description of the homepage share image. Keep PickupRadar.');
     line('home.hero.lede', 'Do you deliver for Uber Eats, DoorDash or Grubhub? See recent pickup waits at restaurants and stores. Avoid long waits. Tap {reportWait} and earn {radarPoints}. No sign-up needed.', 'Homepage introduction. Keep the delivery-app names. {reportWait} and {radarPoints} are the app labels.', { appSlots: { reportWait: 'home.reportWait', radarPoints: 'radar.balance' } });
     line('home.hero.try', 'Try it with real data', 'Button that jumps to the live preview on the homepage.');
     line('home.hero.availability', 'Availability', 'Accessible name for the live-city and app-status notes. Not shown on screen.');

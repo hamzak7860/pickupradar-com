@@ -1,385 +1,385 @@
 {
   "languages": {
     "ak": {
-      "v": "0c78d0ee7898",
+      "v": "d6353b4a2368",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "am": {
-      "v": "e449ff0e0025",
+      "v": "d7eb13daeaae",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ar": {
-      "v": "23a13b671d13",
+      "v": "5b3de46e9239",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "bg": {
-      "v": "5c20009997f7",
+      "v": "ea9d7f349f73",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "bn": {
-      "v": "7821c0e8ac81",
+      "v": "5cb2bbd266b7",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ceb": {
-      "v": "0c1ae96f8d06",
+      "v": "944e35b6f17e",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "cs": {
-      "v": "279cdaa1261f",
+      "v": "8533aca56a31",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "cy": {
-      "v": "844a979c2b28",
+      "v": "d1bd6751f97d",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "da": {
-      "v": "3c156b9bc4fb",
+      "v": "b66dec972f4a",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "de": {
-      "v": "31807f143db7",
+      "v": "a99fc8be79f6",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "el": {
-      "v": "436bd63532cb",
+      "v": "150358514ae7",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "es": {
-      "v": "e5155f2d607f",
+      "v": "880520a35024",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "fa": {
-      "v": "80cbf329246e",
+      "v": "b4aa0d3eb70d",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "fi": {
-      "v": "00030914a2df",
+      "v": "4a0f185cd6e8",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "fr": {
-      "v": "be44e41e4057",
+      "v": "6084f4409c30",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ga": {
-      "v": "25ca277b990a",
+      "v": "3a63825dbea9",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "gu": {
-      "v": "7998b5329f21",
+      "v": "6846fde74852",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ha": {
-      "v": "d8633376cccc",
+      "v": "1341d20ea089",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "hi": {
-      "v": "31f92162ceb8",
+      "v": "12af678492cc",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ht": {
-      "v": "5d8172052171",
+      "v": "08a632dea921",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "hu": {
-      "v": "f36d04bd7656",
+      "v": "6eea0023a5e7",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "id": {
-      "v": "cf360db4a4d1",
+      "v": "d1581dd5fdef",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ig": {
-      "v": "eeb059928417",
+      "v": "1dacf89d0757",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "it": {
-      "v": "cc8f863177fa",
+      "v": "f030b3a43948",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ja": {
-      "v": "0ec684bfcfd3",
+      "v": "015c5e09166f",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ko": {
-      "v": "59dc1f1ad7fb",
+      "v": "649c5e252923",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ku": {
-      "v": "ef7c2faa40a4",
+      "v": "48edc9972754",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "lg": {
-      "v": "9cac35c04371",
+      "v": "3e972915c8dd",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ln": {
-      "v": "5c2e6af6f4a0",
+      "v": "d1b2b177bfbe",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "lt": {
-      "v": "9bfccd031a69",
+      "v": "2a18eb4b7252",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ml": {
-      "v": "2cbb79e64cb1",
+      "v": "2b222f39fc9f",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ms": {
-      "v": "7f9c9e2fc4de",
+      "v": "dfd993092535",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "nb": {
-      "v": "7e29834ede92",
+      "v": "27379543606c",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ne": {
-      "v": "dfa0dfd2e240",
+      "v": "ac1fb8de8535",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "nl": {
-      "v": "75a031b60cc6",
+      "v": "1e1210415de4",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "om": {
-      "v": "300a866428ed",
+      "v": "5ea2df902a23",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "pa": {
-      "v": "48063948e53c",
+      "v": "3b64e58f9dca",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "pl": {
-      "v": "7a576317b0a4",
+      "v": "c4ac11dca55c",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "prs": {
-      "v": "e7b286b7a227",
+      "v": "7186980179d1",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ps": {
-      "v": "51df8ef07adc",
+      "v": "d71f67f4f5e3",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "pt": {
-      "v": "b07afdafe0fa",
+      "v": "cf98d5aef2af",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ro": {
-      "v": "1900b61d55a1",
+      "v": "91169cd425da",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ru": {
-      "v": "d7111adb37a9",
+      "v": "368a1b7aa9b0",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "rw": {
-      "v": "663f06b159d8",
+      "v": "77c7b2a731d0",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "si": {
-      "v": "2908cebd2826",
+      "v": "59aea53e81a6",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "sm": {
-      "v": "12581454df8a",
+      "v": "facba2b5fd6b",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "sn": {
-      "v": "9367549bc335",
+      "v": "b4c543fbf535",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "so": {
-      "v": "f6cc61cf7594",
+      "v": "22e1591f0468",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "sq": {
-      "v": "58ed5e2ef5a5",
+      "v": "776628ed79b6",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "sv": {
-      "v": "45ca8d54dc12",
+      "v": "ab8de361f270",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "sw": {
-      "v": "48c8ed340662",
+      "v": "18cf34fb0f74",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ta": {
-      "v": "d8baefeffb96",
+      "v": "4183615192a4",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "te": {
-      "v": "effa55386bc2",
+      "v": "0975922370b8",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "th": {
-      "v": "75bccf087b3b",
+      "v": "76f95b573eb7",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ti": {
-      "v": "13bc1b2d483f",
+      "v": "b10ea3df93d7",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "tl": {
-      "v": "de841b78d633",
+      "v": "704ea4901d01",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "tr": {
-      "v": "773e8ecbdc68",
+      "v": "289d94caefde",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "uk": {
-      "v": "acd59e56e60a",
+      "v": "d49106ab400c",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "ur": {
-      "v": "a518b60f41aa",
+      "v": "8b5c0c99e90d",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "vi": {
-      "v": "71a95fde96e4",
+      "v": "1c3e5dfafc8f",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "wo": {
-      "v": "d69e6c0401b0",
+      "v": "ff75b42fe9d4",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "yo": {
-      "v": "e7541d59090f",
+      "v": "de71fc0f675e",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "zh-Hans": {
-      "v": "fa59f9b47228",
+      "v": "6c28f762a5df",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"
     },
     "zh-Hant": {
-      "v": "c4a7c1d2d5b1",
+      "v": "0919a701737a",
       "keys": 191,
       "quality": "machine",
       "date": "2026-11-03"

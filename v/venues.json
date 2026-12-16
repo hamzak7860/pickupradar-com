@@ -51,9 +51,9 @@
     },
     "0049ea20-321e-4248-b3e0-5c1383d438bc": {
       "name": "Dunkin'",
-      "area": "Uptown",
+      "area": "Uptown · North Broadway",
       "city": "Chicago",
-      "v": "ddd64b5764"
+      "v": "1a3264c8f1"
     },
     "004fbec0-38e8-47f2-8e04-55640d6899ee": {
       "name": "Super Mercado El Ranchito",
@@ -1531,6 +1531,12 @@
       "city": "Chicago",
       "v": "0c762a3736"
     },
+    "0be0a12a-840d-4721-950c-6526232c4d07": {
+      "name": "Dunkin'",
+      "area": "Near South Side · South Doctor Martin Luther King Junior Drive",
+      "city": "Chicago",
+      "v": "b9110b1f9e"
+    },
     "0be0b410-ab03-456e-b0e8-f51c1c122cd0": {
       "name": "Tommy's on Grand",
       "area": "Belmont Cragin",
@@ -2226,6 +2232,12 @@
       "area": "Loop",
       "city": "Chicago",
       "v": "efd2b91bd7"
+    },
+    "11154a62-2646-4093-ae3a-a9d4d40207d8": {
+      "name": "Al's #1 Italian Beef",
+      "area": "Near West Side",
+      "city": "Chicago",
+      "v": "3e7ff010bd"
     },
     "111786c4-9386-4489-a641-bbc2409ae556": {
       "name": "Nando's",
@@ -3153,9 +3165,9 @@
     },
     "19309811-8362-405f-b267-a48b4068c122": {
       "name": "Subway",
-      "area": "Washington Heights",
+      "area": "Washington Heights · South Halsted Street",
       "city": "Chicago",
-      "v": "83ad1a0f5b"
+      "v": "1692f83385"
     },
     "1931f26b-a574-4e7e-8d3e-6245ff963390": {
       "name": "McDonald's",
@@ -4237,6 +4249,12 @@
       "city": "Chicago",
       "v": "fbb642640b"
     },
+    "21a926eb-939d-4c4e-a593-52a826ef7727": {
+      "name": "Dunkin'",
+      "area": "Dunning",
+      "city": "Chicago",
+      "v": "e5b2fd62cb"
+    },
     "21ab592a-3f49-4f9f-a199-fd1ebc9a43aa": {
       "name": "Popeyes",
       "area": "North Park",
@@ -4806,6 +4824,12 @@
       "area": "West Lawn",
       "city": "Chicago",
       "v": "e8fbecdfd6"
+    },
+    "26dfcc7c-c79e-4052-9e08-a284e689a7e1": {
+      "name": "Assad's Mediterranean Bites",
+      "area": "Uptown",
+      "city": "Chicago",
+      "v": "768c10be41"
     },
     "26e3003e-3206-44c1-9532-7997af216182": {
       "name": "Seafood Originals",
@@ -5821,6 +5845,12 @@
       "city": "Chicago",
       "v": "93d2830c79"
     },
+    "30b45cfc-7f65-412b-9959-dfd8df813c69": {
+      "name": "Dunkin'",
+      "area": "West Lawn",
+      "city": "Chicago",
+      "v": "5005cce8e1"
+    },
     "30cfbb30-143d-4dfb-94cb-d7db2e435784": {
       "name": "La Cebollita",
       "area": "Archer Heights",
@@ -6517,6 +6547,12 @@
       "city": "Chicago",
       "v": "322b812c62"
     },
+    "36997b85-5881-468d-9529-b28f876b77a9": {
+      "name": "ALDI",
+      "area": "Near North Side · West Huron Street",
+      "city": "Chicago",
+      "v": "4fdc787620"
+    },
     "36a2fecc-4520-4ea3-b3a8-bab2d98f31a3": {
       "name": "Conviant Store",
       "area": "Roseland",
@@ -6831,9 +6867,9 @@
     },
     "387baa66-cbea-403e-a164-a483994cedd0": {
       "name": "Subway",
-      "area": "Logan Square",
+      "area": "Logan Square · 3129 West Armitage Avenue",
       "city": "Chicago",
-      "v": "d67550b046"
+      "v": "811a077b62"
     },
     "388c8e63-bddf-449f-8416-0d9a8c4717bf": {
       "name": "Zalman's Hot Dogs",
@@ -7237,6 +7273,12 @@
       "city": "Chicago",
       "v": "2f06cdb044"
     },
+    "3c2403b6-c2ac-4d6f-a75c-97d3b85cb658": {
+      "name": "Subway",
+      "area": "Washington Heights · West 95th Street",
+      "city": "Chicago",
+      "v": "88926512fb"
+    },
     "3c28ae1b-8989-4b41-82a4-c078fac763b9": {
       "name": "Wingstop",
       "area": "Chatham",
@@ -7620,6 +7662,12 @@
       "area": "Portage Park",
       "city": "Chicago",
       "v": "0b6eb592f7"
+    },
+    "3fa3806c-21a0-49c1-a2b3-5e4fc71cadec": {
+      "name": "Potbelly",
+      "area": "Lake View · West Belmont Avenue",
+      "city": "Chicago",
+      "v": "7489d3de50"
     },
     "3fb2f71c-87d6-489a-8c20-4cefe7e75c6a": {
       "name": "Ryo Sushi",
@@ -8509,6 +8557,12 @@
       "city": "Chicago",
       "v": "84ebf21c6a"
     },
+    "480f031a-948c-4d55-a2ce-aaa5b296712e": {
+      "name": "Chipotle Mexican Grill",
+      "area": "Lincoln Square",
+      "city": "Chicago",
+      "v": "47154a9cce"
+    },
     "482501bb-bb85-42c8-8611-a2db84cd72b2": {
       "name": "Indo Pak Meat & Grocery",
       "area": "Albany Park",
@@ -8539,6 +8593,12 @@
       "city": "Chicago",
       "v": "f6d1e0b74d"
     },
+    "48528929-c01c-4d07-b80c-5bd1137b2764": {
+      "name": "Dunkin'",
+      "area": "Jefferson Park",
+      "city": "Chicago",
+      "v": "cdead5170a"
+    },
     "4878941d-6f93-44f1-8e3b-ac29af96faa9": {
       "name": "3 Sauces Hainam Chicken Rice 海南鸡饭",
       "area": "Armour Square",
@@ -8556,6 +8616,12 @@
       "area": "Lake View",
       "city": "Chicago",
       "v": "d4f8dff2b3"
+    },
+    "48935469-4c42-432a-9418-4985746add6f": {
+      "name": "Subway",
+      "area": "Lake View · North Sheridan Road",
+      "city": "Chicago",
+      "v": "6172867bee"
     },
     "48a4e703-e51f-4ef5-97c5-d44b969f129a": {
       "name": "Food Mart",
@@ -9499,6 +9565,12 @@
       "city": "Chicago",
       "v": "70f68759a0"
     },
+    "5040312d-f156-427b-bec9-af14abaa724a": {
+      "name": "Dunkin'",
+      "area": "Gage Park",
+      "city": "Chicago",
+      "v": "24ae415a07"
+    },
     "50490ea7-0e30-475c-a5e8-368478b9cdf5": {
       "name": "Parkway Hoagies",
       "area": "Woodlawn",
@@ -9612,6 +9684,12 @@
       "area": "West Englewood",
       "city": "Chicago",
       "v": "ad5acede42"
+    },
+    "514bce0a-9474-4b06-97db-f3b486770b6e": {
+      "name": "Dunkin'",
+      "area": "Greater Grand Crossing",
+      "city": "Chicago",
+      "v": "1bd4cf2b1c"
     },
     "5157f5eb-f333-4d06-9fc1-2ffe37a54691": {
       "name": "Fry Me a River",
@@ -10056,6 +10134,12 @@
       "area": "Armour Square",
       "city": "Chicago",
       "v": "1224f98c66"
+    },
+    "556612a0-deb3-4968-8a5c-67ae20897c92": {
+      "name": "Potbelly",
+      "area": "Loop · South Dearborn Street",
+      "city": "Chicago",
+      "v": "e99e87d007"
     },
     "55837b5f-3d9e-4590-ab83-2a502c8db11b": {
       "name": "Ho Ho Restaurant",
@@ -10993,6 +11077,12 @@
       "city": "Chicago",
       "v": "e4dc1c00e7"
     },
+    "5d34594e-e5bf-49e4-9f7f-45dc0f413bab": {
+      "name": "Tso Good",
+      "area": "Lake View",
+      "city": "Chicago",
+      "v": "2b7188e61c"
+    },
     "5d38eb74-c8b3-425c-86fb-ff47174fc5c1": {
       "name": "Lake Shore Grocers",
       "area": "Near North Side",
@@ -11203,6 +11293,12 @@
       "city": "Chicago",
       "v": "a54628e22b"
     },
+    "5f27915e-3060-4233-b994-32237a88c5a7": {
+      "name": "China Dragon",
+      "area": "Lower West Side",
+      "city": "Chicago",
+      "v": "20c2251b84"
+    },
     "5f2c29fd-061e-46a9-95ed-d3f8ea0a8996": {
       "name": "Burger King",
       "area": "South Deering",
@@ -11307,9 +11403,9 @@
     },
     "600b47c2-c3c9-46b6-bb34-3e9cf72488fa": {
       "name": "Dunkin'",
-      "area": "Near South Side",
+      "area": "Near South Side · South Michigan Avenue",
       "city": "Chicago",
-      "v": "9ce0ee5bae"
+      "v": "a0af01f409"
     },
     "601d44c4-71d2-4500-aa84-36023ee9e132": {
       "name": "Choppers",
@@ -11826,6 +11922,12 @@
       "area": "Calumet Heights",
       "city": "Chicago",
       "v": "eca4b1c3bf"
+    },
+    "650cc45f-8aa8-4797-9689-d897bf70ba46": {
+      "name": "Al's #1 Italian Beef",
+      "area": "Avondale",
+      "city": "Chicago",
+      "v": "cca13919a2"
     },
     "651e87ec-1260-40a6-a86d-0ed669e62bc3": {
       "name": "Sun Wing Supermarket",
@@ -12345,9 +12447,9 @@
     },
     "69f81330-e704-4c85-8721-2826200e2c32": {
       "name": "ALDI",
-      "area": "Near North Side",
+      "area": "Near North Side · West Division Street",
       "city": "Chicago",
-      "v": "2b97708bb1"
+      "v": "c2edc20e74"
     },
     "69fe771b-93a3-486f-8ad7-f0db21bc4ae7": {
       "name": "Evelyn's Food Market",
@@ -12837,9 +12939,9 @@
     },
     "6df3db09-e937-496e-aa00-6cc2393c9a06": {
       "name": "Dunkin'",
-      "area": "Loop · West Madison Street",
+      "area": "Loop · 201 West Madison Street",
       "city": "Chicago",
-      "v": "7ace023a4d"
+      "v": "051610447a"
     },
     "6df9af94-6855-49a5-88e2-b90331e7857d": {
       "name": "Kajiken",
@@ -13212,6 +13314,12 @@
       "area": "Greater Grand Crossing",
       "city": "Chicago",
       "v": "9de758290a"
+    },
+    "714c6604-b48d-4def-b809-661f3dc06e40": {
+      "name": "Dunkin'",
+      "area": "Lower West Side · West Cermak Road",
+      "city": "Chicago",
+      "v": "f7d954617c"
     },
     "7150f137-8a92-483c-b5f4-d510102bc80f": {
       "name": "Home Run Inn Pizza",
@@ -13809,9 +13917,9 @@
     },
     "762b5b13-a48c-4ac3-87cd-dccc6226ea47": {
       "name": "Potbelly",
-      "area": "Lake View",
+      "area": "Lake View · North Southport Avenue",
       "city": "Chicago",
-      "v": "f2316955af"
+      "v": "e25826c9ef"
     },
     "7631ecd1-cd91-4810-94e6-a16884e2456e": {
       "name": "King Gyros",
@@ -14203,6 +14311,12 @@
       "city": "Chicago",
       "v": "a391275b5e"
     },
+    "78dbe9a7-a60f-4c73-9f8a-e145806a7175": {
+      "name": "Dunkin'",
+      "area": "West Town · North Western Avenue",
+      "city": "Chicago",
+      "v": "fa4ce6067a"
+    },
     "78df48e4-f262-4eda-9cad-91d6b5ae476a": {
       "name": "Super Food & Liquors",
       "area": "Edgewater",
@@ -14425,6 +14539,12 @@
       "city": "Chicago",
       "v": "8a1e5a9e53"
     },
+    "7ae4a835-5cf8-41da-94a5-88c98e99fc61": {
+      "name": "Arepa Pa Los Pana",
+      "area": "Rogers Park",
+      "city": "Chicago",
+      "v": "9b5e3d21e1"
+    },
     "7af0bce0-0d15-4d6f-9b44-78f597cd767e": {
       "name": "McDonald's",
       "area": "Mount Greenwood",
@@ -14581,6 +14701,12 @@
       "city": "Chicago",
       "v": "38359b31df"
     },
+    "7cf3e75a-332a-4aa2-954a-ca3fbde90d4e": {
+      "name": "Dunkin'",
+      "area": "Loop · South Clark Street",
+      "city": "Chicago",
+      "v": "1ea66a0dac"
+    },
     "7cf3f0e2-ea46-4054-96cc-51dd4609827f": {
       "name": "Mister Tiger",
       "area": "West Town",
@@ -14604,6 +14730,12 @@
       "area": "South Lawndale",
       "city": "Chicago",
       "v": "1b129c38a3"
+    },
+    "7d2ac94c-a768-4702-a8f4-c7a898f55b41": {
+      "name": "Potbelly",
+      "area": "Loop · East Wacker Drive",
+      "city": "Chicago",
+      "v": "578a167110"
     },
     "7d2b2584-419d-4d80-9aa1-300a60766a8d": {
       "name": "Panchitos Tacos",
@@ -14689,6 +14821,12 @@
       "city": "Chicago",
       "v": "b0770965cc"
     },
+    "7dc35755-03e5-4ee9-b572-3c257ad398e5": {
+      "name": "Subway",
+      "area": "Loop · West Washington Street",
+      "city": "Chicago",
+      "v": "c45c99d2cd"
+    },
     "7dd12c6b-6063-4805-a3bc-6ac66e012c4f": {
       "name": "Chim Thai Cuisine",
       "area": "Albany Park",
@@ -14742,6 +14880,12 @@
       "area": "Loop",
       "city": "Chicago",
       "v": "f29e0776eb"
+    },
+    "7e514da5-63c6-4147-a8b9-c2c15f6d3a90": {
+      "name": "Dunkin'",
+      "area": "Lower West Side · West 24th Street",
+      "city": "Chicago",
+      "v": "b5e639f271"
     },
     "7e56c6a3-73b3-4465-9f5c-65be3eeda3ec": {
       "name": "Emiliano's Restaurant",
@@ -15012,6 +15156,12 @@
       "area": "Garfield Ridge",
       "city": "Chicago",
       "v": "54d0933fdd"
+    },
+    "8162a2c3-2d60-48f8-9c03-307b45bc9a5c": {
+      "name": "Subway",
+      "area": "Lower West Side · 1955 West Cermak Road",
+      "city": "Chicago",
+      "v": "9786b69beb"
     },
     "816d560a-d92f-47e3-9def-60a5675a2992": {
       "name": "Ed Debevic's",
@@ -16549,6 +16699,12 @@
       "city": "Chicago",
       "v": "bda667bbcb"
     },
+    "9022a35f-4607-4f56-b588-4d4b559b465e": {
+      "name": "Subway",
+      "area": "Logan Square · 1768 West Armitage Avenue",
+      "city": "Chicago",
+      "v": "47c2baa3db"
+    },
     "90292ebd-252e-4784-9c58-f8f55bac95ea": {
       "name": "Plaza Mini Mart",
       "area": "Jefferson Park",
@@ -16683,15 +16839,21 @@
     },
     "91abf6d5-fdf6-4868-82f3-13e3d9103e51": {
       "name": "Subway",
-      "area": "Lower West Side",
+      "area": "Lower West Side · 2352 West Cermak Road",
       "city": "Chicago",
-      "v": "20f547a740"
+      "v": "e2fcca4f21"
     },
     "91ad5994-c03f-40bb-9a5b-155f1b1ed50b": {
       "name": "Star Sub",
       "area": "South Chicago",
       "city": "Chicago",
       "v": "4c2a60f321"
+    },
+    "91b8bdba-9df8-4c4d-a7c9-1bf2bb07619b": {
+      "name": "Dunkin'",
+      "area": "Near South Side · South Wabash Avenue",
+      "city": "Chicago",
+      "v": "6f5635ec9d"
     },
     "91d67f11-616f-48e8-910c-e9d54e0173e0": {
       "name": "Las Fuentes",
@@ -17329,6 +17491,12 @@
       "city": "Chicago",
       "v": "44158a5389"
     },
+    "980e8c6f-8c45-4639-b593-d28198566ca2": {
+      "name": "Subway",
+      "area": "Logan Square · West Fullerton Avenue",
+      "city": "Chicago",
+      "v": "110d551ed1"
+    },
     "981e2f12-c70f-4690-bcd0-822e5705865c": {
       "name": "The Walnut Room",
       "area": "Loop",
@@ -17373,9 +17541,9 @@
     },
     "983df1fd-97b1-493e-b5b3-6fdd87e527bb": {
       "name": "Dunkin'",
-      "area": "Near West Side · West Roosevelt Road",
+      "area": "Near West Side · 500 West Roosevelt Road",
       "city": "Chicago",
-      "v": "bafb1e6f20"
+      "v": "21b49ff4e1"
     },
     "98414b4f-26f3-4df9-b731-7584b40cb73d": {
       "name": "Macia's Produce",
@@ -17808,6 +17976,12 @@
       "area": "Calumet Heights",
       "city": "Chicago",
       "v": "44115b606e"
+    },
+    "9c398137-da84-4ef8-bbd8-549e1f2804bc": {
+      "name": "Bartoli's Pizzeria",
+      "area": "North Center",
+      "city": "Chicago",
+      "v": "46c4d1922c"
     },
     "9c60ba61-5a44-42a0-8325-c206e4e7a65a": {
       "name": "Surf's Up",
@@ -18631,6 +18805,12 @@
       "city": "Chicago",
       "v": "bb9b37a1a6"
     },
+    "a2e829f0-ff32-4443-964e-b564aedd113a": {
+      "name": "Dunkin'",
+      "area": "Garfield Ridge",
+      "city": "Chicago",
+      "v": "808c571add"
+    },
     "a2fa601f-4952-46ad-832a-aeee957b26a0": {
       "name": "Monti's",
       "area": "Lincoln Square",
@@ -19117,6 +19297,12 @@
       "city": "Chicago",
       "v": "f088932dd6"
     },
+    "a756ae7e-4732-4da3-ac8c-9a02aa8033c1": {
+      "name": "Dunkin'",
+      "area": "Chatham",
+      "city": "Chicago",
+      "v": "01775c8c1a"
+    },
     "a75c2d12-672b-4677-b575-2eb3cba31fb8": {
       "name": "El Taconazo La Fiesta",
       "area": "Belmont Cragin",
@@ -19489,6 +19675,12 @@
       "city": "Chicago",
       "v": "efd30c06a3"
     },
+    "aad71294-75fe-4b5d-aefd-a25cea6971f0": {
+      "name": "Dunkin'",
+      "area": "North Lawndale",
+      "city": "Chicago",
+      "v": "a02dd9d736"
+    },
     "aad851ea-a265-4860-8e94-b8e6279cb423": {
       "name": "Savanna Breakfast & Lunch",
       "area": "Lake View",
@@ -19578,6 +19770,12 @@
       "area": "West Town",
       "city": "Chicago",
       "v": "0293eaa452"
+    },
+    "ab5fb79b-71ac-40a5-824f-bca019e9519a": {
+      "name": "7-Eleven",
+      "area": "West Ridge · West Touhy Avenue",
+      "city": "Chicago",
+      "v": "17f6e15b34"
     },
     "ab66cd9c-9e00-4fc8-87f7-b16b776e1ec0": {
       "name": "Papo's 28 Express - South Pulaski Road",
@@ -20250,6 +20448,12 @@
       "area": "Near North Side",
       "city": "Chicago",
       "v": "9033a5eaf8"
+    },
+    "b151b972-a45c-4733-9bd4-792d61d91d22": {
+      "name": "Aloha Hawaiian BBQ",
+      "area": "South Lawndale",
+      "city": "Chicago",
+      "v": "4831ea05d6"
     },
     "b167ac3d-48df-4b90-b52a-a28e07292d51": {
       "name": "Galaxy Food Mart",
@@ -21246,6 +21450,12 @@
       "area": "West Lawn",
       "city": "Chicago",
       "v": "1f32bd777c"
+    },
+    "b95bb4e5-ac03-4b26-991f-7a80c9b91847": {
+      "name": "Dunkin'",
+      "area": "North Center",
+      "city": "Chicago",
+      "v": "4e75f4dc1b"
     },
     "b97aa330-24fa-43af-8fb3-f9316f03c792": {
       "name": "McDonald's",
@@ -22629,9 +22839,9 @@
     },
     "c6201eb0-c719-43fc-a115-b5bd5e7034b6": {
       "name": "Dunkin'",
-      "area": "Lower West Side",
+      "area": "Lower West Side · West 18th Street",
       "city": "Chicago",
-      "v": "51b335e68f"
+      "v": "ec66fab44a"
     },
     "c62074dd-aed9-4859-a7b5-4bb9df63dfc1": {
       "name": "N W Food & Liquor",
@@ -23419,6 +23629,12 @@
       "city": "Chicago",
       "v": "761f361409"
     },
+    "cc3fd83d-dd9e-49b7-bca5-c9fe485a3c82": {
+      "name": "Dunkin'",
+      "area": "South Chicago",
+      "city": "Chicago",
+      "v": "c415fe9bed"
+    },
     "cc401745-3d47-44ff-a12b-c5d27a6023e6": {
       "name": "JJ Fish and Chicken",
       "area": "North Lawndale · West Cermak Road",
@@ -23527,6 +23743,12 @@
       "city": "Chicago",
       "v": "6da22ce600"
     },
+    "cce8d004-9688-4ede-83b5-c4a4bc93508c": {
+      "name": "Dunkin'",
+      "area": "Uptown · West Lawrence Avenue",
+      "city": "Chicago",
+      "v": "12736c1b63"
+    },
     "ccefcf63-f403-4855-bb99-a64349e472c5": {
       "name": "5 Rabanitos",
       "area": "Hyde Park",
@@ -23598,6 +23820,12 @@
       "area": "Auburn Gresham",
       "city": "Chicago",
       "v": "ff1c53a4cc"
+    },
+    "cdb563f0-cee2-47d0-8b20-0f8ce3c884ee": {
+      "name": "Dunkin'",
+      "area": "Brighton Park",
+      "city": "Chicago",
+      "v": "c4f65511ee"
     },
     "cdbc97ce-a126-42a1-8e8e-fb1e4d7d06fe": {
       "name": "Sammy's Touch",
@@ -23940,6 +24168,12 @@
       "area": "Loop",
       "city": "Chicago",
       "v": "8cd50291b9"
+    },
+    "d0b58e8f-c8d7-4b10-87bf-46d17683fe7c": {
+      "name": "Dunkin'",
+      "area": "West Elsdon",
+      "city": "Chicago",
+      "v": "33b9e1ac8b"
     },
     "d0c1e12c-37ac-4fc5-b0ee-5ca4ef80f65f": {
       "name": "Thai Twins Co",
@@ -24703,6 +24937,12 @@
       "city": "Chicago",
       "v": "7c5703ce56"
     },
+    "d6d643fa-1d08-4c21-aace-6175f753ca67": {
+      "name": "Dunkin'",
+      "area": "Loop · 103 West Madison Street",
+      "city": "Chicago",
+      "v": "2ab0fee995"
+    },
     "d6db5fb5-1c4d-4d9d-9d50-3065f263cec2": {
       "name": "Happy Camper Pizza",
       "area": "Near North Side",
@@ -25428,6 +25668,12 @@
       "area": "Auburn Gresham",
       "city": "Chicago",
       "v": "ffaaf1569b"
+    },
+    "dd130514-559c-431c-9ff3-960a84c86636": {
+      "name": "Subway",
+      "area": "Morgan Park",
+      "city": "Chicago",
+      "v": "1aa2421a35"
     },
     "dd136390-92a0-43cd-ad8b-f685dd1b8b15": {
       "name": "African Food & Liquor",
@@ -26412,6 +26658,12 @@
       "area": "Avalon Park",
       "city": "Chicago",
       "v": "ee44276ce4"
+    },
+    "e515ce19-de9b-4124-b223-8b08af659636": {
+      "name": "Hoagy House",
+      "area": "South Shore",
+      "city": "Chicago",
+      "v": "4afef8e9ee"
     },
     "e534c092-77f3-4e0b-bc00-f63bd028482e": {
       "name": "MCCB",
@@ -27643,6 +27895,12 @@
       "city": "Chicago",
       "v": "831dd0bf32"
     },
+    "ef490db5-983c-4be3-b314-2749fc0158d1": {
+      "name": "Dunkin'",
+      "area": "Mount Greenwood",
+      "city": "Chicago",
+      "v": "f0284ddae0"
+    },
     "ef4c1dbc-a3b4-41d6-b2bf-ab88072b3690": {
       "name": "Khan B.B.Q. Restaurant",
       "area": "West Ridge",
@@ -28159,6 +28417,12 @@
       "city": "Chicago",
       "v": "7de75f3752"
     },
+    "f445c5e3-5ed7-451e-9008-f427e1393b11": {
+      "name": "Dunkin'",
+      "area": "Chicago Lawn",
+      "city": "Chicago",
+      "v": "680330b125"
+    },
     "f44a8fed-bcaf-4dd4-b31e-40f3226212f8": {
       "name": "Vito & Nick's Pizzeria",
       "area": "Ashburn",
@@ -28362,6 +28626,12 @@
       "area": "Uptown",
       "city": "Chicago",
       "v": "f875039186"
+    },
+    "f620c4d6-93fd-467c-a67c-987ab60893d8": {
+      "name": "Primos Chicago Pizza",
+      "area": "Near West Side",
+      "city": "Chicago",
+      "v": "ce259e199e"
     },
     "f6231768-1259-4128-890a-8a2ee65ca755": {
       "name": "52 North Deli & Grill",
@@ -28789,6 +29059,12 @@
       "city": "Chicago",
       "v": "b8ea79ec9b"
     },
+    "f9b1910f-4af5-4ea6-a5f4-4d172bc6dcb0": {
+      "name": "Dunkin'",
+      "area": "Austin",
+      "city": "Chicago",
+      "v": "99d4bd2f60"
+    },
     "f9b25497-5cef-4dd7-906a-535069a675e2": {
       "name": "The Stockyard Coffeehouse",
       "area": "Bridgeport",
@@ -29028,6 +29304,12 @@
       "area": "Archer Heights",
       "city": "Chicago",
       "v": "16fe6456e9"
+    },
+    "fb9e652e-49e6-48eb-a2fc-29603cf79b5b": {
+      "name": "Dunkin'",
+      "area": "Near West Side · 1651 West Roosevelt Road",
+      "city": "Chicago",
+      "v": "06790eee81"
     },
     "fba888f3-c413-4371-9a2d-03b2a55e0154": {
       "name": "Ruby's Fast Food",

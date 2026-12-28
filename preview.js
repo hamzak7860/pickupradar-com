@@ -714,8 +714,8 @@ function mountPickupRadarPreview(container, options) {
     rootFindAll('[data-support-privacy]').forEach((el) => el.setAttribute('href', links.privacy));
   }
 
-  const APP_STORE_URL = '';
-  const PLAY_STORE_URL = '';
+  const APP_STORE_URL = 'https://apps.apple.com/app/id6776707859';
+  const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.pickupradar.app';
 
   const SUPABASE_URL = 'https://jvsseskherxmtcuumldq.supabase.co';
   const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp2c3Nlc2toZXJ4bXRjdXVtbGRxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MTQwMTcsImV4cCI6MjA5NDA5MDAxN30.lsbs-umYa1a05GUi3sLZUvS609XlyPQjrcgAPp7HvOU';

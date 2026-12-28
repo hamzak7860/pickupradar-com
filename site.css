@@ -385,6 +385,22 @@ summary:focus-visible {
 
 .w-btn-quiet:hover { border-color: #2d5876; }
 
+/* ---------- Store buttons (official badges, unchanged; free space around them: a quarter of their height) ---------- */
+
+.w-stores {
+  --w-badge: clamp(42px, 12.6vw, 54px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.w-stores a { display: block; border-radius: 9px; }
+
+.w-stores img { display: block; width: auto; height: var(--w-badge); }
+
+.w-stores + .w-actions { margin-top: 16px; }
+
 /* ---------- App chips (same values as the app) ---------- */
 
 .w-pill {

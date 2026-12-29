@@ -357,7 +357,7 @@ function mountPickupRadarPreview(container, options) {
   // ---- Language (app: lib/i18n.tsx + lib/translations, built by tools/build-translations.js) ----
   // i18n/<code>.json are the app's own dictionaries. Missing keys fall back to English.
   const I18N_STORAGE_KEY = 'pickupradar_language_v1';
-  const I18N_VERSION = 'c096956';
+  const I18N_VERSION = '5f85a29';
   const I18N_BASE = options.i18nBase || 'i18n/';
   const RTL_CODES = (CC && CC.RTL_LANGUAGE_CODES) || ['ur', 'ar', 'fa', 'ps', 'prs'];
   const LANGUAGE_ENTRIES = CC && CC.getAllLanguageEntries

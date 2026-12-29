@@ -49,6 +49,8 @@
     app('shared.term.orderStartsOnArrival', 'Order starts after arrival', 'report.orderStartsOnArrival.title', appLabel);
     app('shared.term.reportRpPrompt', 'Report needed · +15 RP', 'home.reportRpPrompt', appLabel);
     app('shared.term.closedNow', 'Closed now', 'problem.closedNow', appLabel);
+    app('shared.term.stillClosed', 'Still closed', 'closed.still', appLabel);
+    app('shared.term.openNow', 'Open now', 'closed.open', appLabel);
     app('shared.term.notReceiving', 'Not receiving orders', 'problem.notReceiving', appLabel);
     app('shared.term.waitReport', 'Valid wait report', 'radar.earning.waitReport', appLabel);
     app('shared.term.waitRp', '+10 RP', 'radar.earning.waitReportRp', appLabel);
@@ -364,7 +366,7 @@
   if (!document.body.hasAttribute('data-site-i18n-page')) return;
 
   var STORAGE_KEY = 'pickupradar_language_v1';
-  var I18N_VERSION = 'c096956';
+  var I18N_VERSION = '5f85a29';
   var CC = window.PickupRadarLogic && window.PickupRadarLogic.countryConfig;
   var LCS = window.PickupRadarLogic && window.PickupRadarLogic.liveCitySelection;
 

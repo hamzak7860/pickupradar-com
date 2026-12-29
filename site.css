@@ -775,12 +775,12 @@ summary:focus-visible {
 .w-see .w-example { grid-area: app; margin: 0; pointer-events: none; user-select: none; }
 
 .w-see .preview-root {
-  --preview-phone-height: 776px;
-  height: 806px;
+  --preview-phone-height: 816px;
+  height: 846px;
 }
 
 /* A whole screen: two waits, a closed place and the "Report wait" bar, like the app. */
-.w-see .phone-screen { height: 776px; min-height: 776px; }
+.w-see .phone-screen { height: 816px; min-height: 816px; }
 
 .w-example .help-btn { display: inline-flex; align-items: center; justify-content: center; }
 
@@ -791,7 +791,7 @@ summary:focus-visible {
 
 .w-example .w-ex-dist { flex-shrink: 0; margin-top: 4px; color: #8fb5d7; font-size: 13px; font-weight: 700; }
 
-/* A closed place is one short line, as in the app (1.0.4). */
+/* A closed place is one short line, and a driver next to it can answer with one tap, as in the app (1.0.4). */
 .w-ex-closed {
   display: flex;
   flex-wrap: wrap;
@@ -814,6 +814,20 @@ summary:focus-visible {
 .w-ex-closed-pill { padding: 3px 9px; border-radius: 999px; background: #4a1a1d; color: #ffb6ba; font-size: 12px; line-height: 17px; font-weight: 800; }
 
 .w-ex-closed .w-ex-dist { margin-top: 0; color: #89a0b8; }
+
+.w-ex-ask { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 4px; }
+
+.w-ex-ask > span { display: flex; flex: 1 1 0; min-width: 0; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 8px 12px; border: 1px solid; border-radius: 14px; font-size: 15px; line-height: 20px; font-weight: 800; text-align: center; }
+
+.w-ex-ask svg { flex-shrink: 0; }
+
+.w-ex-ask > .w-ex-still { background: #2a171c; border-color: #6b2e35; color: #ffd3d6; }
+
+.w-ex-ask > .w-ex-open { background: #12291e; border-color: #2c6b49; color: #c9f7da; }
+
+.w-ex-still svg { color: #ffb6ba; }
+
+.w-ex-open svg { color: #8be6ae; }
 
 .w-example .w-ex-banner {
   margin: 0 0 10px;
@@ -851,8 +865,8 @@ summary:focus-visible {
     flex: 0 0 auto;
     width: 418px;
     max-width: 418px;
-    height: 806px;
-    margin-bottom: calc(-806px * (1 - var(--preview-fit-scale, 1)));
+    height: 846px;
+    margin-bottom: calc(-846px * (1 - var(--preview-fit-scale, 1)));
     transform: scale(var(--preview-fit-scale, 1));
     transform-origin: top center;
   }

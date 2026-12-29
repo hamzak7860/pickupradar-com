@@ -21,7 +21,7 @@ const path = require('path');
 const vm = require('vm');
 const { execFileSync } = require('child_process');
 
-const DEFAULT_COMMIT = 'c096956'; // app 1.0.3 (release-1.0.3-android)
+const DEFAULT_COMMIT = '5f85a29'; // app 1.0.4 (release-1.0.4-android)
 const OUTPUT_DIR = path.resolve(__dirname, '..', 'i18n');
 
 function parseArgs(argv) {

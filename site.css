@@ -775,12 +775,12 @@ summary:focus-visible {
 .w-see .w-example { grid-area: app; margin: 0; pointer-events: none; user-select: none; }
 
 .w-see .preview-root {
-  --preview-phone-height: 804px;
-  height: 834px;
+  --preview-phone-height: 776px;
+  height: 806px;
 }
 
-/* A whole screen: three cards and the "Report wait" bar, like the app. */
-.w-see .phone-screen { height: 804px; min-height: 804px; }
+/* A whole screen: two waits, a closed place and the "Report wait" bar, like the app. */
+.w-see .phone-screen { height: 776px; min-height: 776px; }
 
 .w-example .help-btn { display: inline-flex; align-items: center; justify-content: center; }
 
@@ -790,6 +790,30 @@ summary:focus-visible {
 .w-example .venue-area { margin-top: 3px; }
 
 .w-example .w-ex-dist { flex-shrink: 0; margin-top: 4px; color: #8fb5d7; font-size: 13px; font-weight: 700; }
+
+/* A closed place is one short line, as in the app (1.0.4). */
+.w-ex-closed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  min-height: 48px;
+  margin-bottom: 10px;
+  padding: 11px 14px;
+  border: 1px solid #182837;
+  border-radius: 16px;
+  background: #0a1118;
+}
+
+.w-ex-closed-name { display: flex; flex: 1 1 auto; align-items: center; gap: 8px; max-width: 100%; color: #a8bed1; font-size: 16px; line-height: 22px; font-weight: 700; }
+
+.w-ex-closed-name svg { flex-shrink: 0; color: #7f93a9; }
+
+.w-ex-closed-end { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
+
+.w-ex-closed-pill { padding: 3px 9px; border-radius: 999px; background: #4a1a1d; color: #ffb6ba; font-size: 12px; line-height: 17px; font-weight: 800; }
+
+.w-ex-closed .w-ex-dist { margin-top: 0; color: #89a0b8; }
 
 .w-example .w-ex-banner {
   margin: 0 0 10px;
@@ -827,8 +851,8 @@ summary:focus-visible {
     flex: 0 0 auto;
     width: 418px;
     max-width: 418px;
-    height: 834px;
-    margin-bottom: calc(-834px * (1 - var(--preview-fit-scale, 1)));
+    height: 806px;
+    margin-bottom: calc(-806px * (1 - var(--preview-fit-scale, 1)));
     transform: scale(var(--preview-fit-scale, 1));
     transform-origin: top center;
   }
